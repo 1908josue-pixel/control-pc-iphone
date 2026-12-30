@@ -1,0 +1,5 @@
+# la clave de cada PC y lo que se genera al usarla
+config.json
+registro.txt
+control.ico
+__pycache__/
